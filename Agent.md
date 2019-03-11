@@ -14,7 +14,7 @@
 
 `void receivingAttack(characterObject ob){`
 
-       // method that set the DeadOrAlive(DOA) attribute after the battle with the character object ob
+       // method that sets the DeadOrAlive(DOA) attribute after the battle with the character object ob
 
 `}`
 
@@ -26,7 +26,7 @@
 
 `void powerup(powerup powerup){`
 
-       // method that increase character abilities with given powerup characteristics
+       // method that increases character abilities with given powerup characteristics
 `}`
 
 
