@@ -10,7 +10,7 @@
       **}**
 
 
-**_getters and setters for all the attributestes_**
+**_getters and setters for all the attributes_**
 
 `void receivingAttack(characterObject ob){`
 
